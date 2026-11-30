@@ -1,0 +1,7 @@
+/pdv
+/pdv.exe
+/*.obj
+/*.o
+/*.pdb
+/*.ilk
+/__pycache__/
